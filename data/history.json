@@ -2620,5 +2620,43 @@
         "topic_bucket": "India markets"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "date_label": "Monday, 30 November 2026",
+    "file": "2026-11-30.html",
+    "headline_preview": "India Reports Strong Q2 GDP Growth Amid Global Economic Uncertainty",
+    "stories": [
+      {
+        "candidate_index": 18,
+        "headline": "India Reports Strong Q2 GDP Growth Amid Global Economic Uncertainty",
+        "summary": "India's economy is expected to report a robust GDP growth rate of approximately 7.6-7.7% for the second quarter. This performance remains resilient despite persistent inflationary pressures and a challenging global macroeconomic environment.",
+        "india_impact": "Strong GDP numbers bolster investor confidence in Indian equities and support the INR, potentially giving the Reserve Bank of India (RBI) more room to manage interest rates without stifling growth. It reinforces India's position as a primary growth engine among major economies, attracting foreign institutional investment (FII) inflows.",
+        "what_to_watch": "Official release of the Q2 GDP data and subsequent commentary from the RBI regarding potential interest rate adjustments in the upcoming policy meeting.",
+        "source": "Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWEl0Szc4Y0dyd3RMUGN2MTZBSTBKTnBjdHRkZVZ5Wk5HRmFrRzhQZVU1T3NXWmkwNFdEQXVkaWppRG9ZczFNY195Smo0aW1jUVZ6MHBIbFEyS0tmVkhZdE14Vktkb18wSE5fMDB1WGhTOXlNbHpHX0pwQWpqZTFnZ1JtcnM3dlRJSXdlbXFscm1oR2lndEpFM0hKU21WV3RVUlV2RUdKN1RYTmF1OGVqVUdQM3FRdkZZT0hWUlE4TGd3QkdRX1VhalhBZUp4T0dKSkdxbXY0QV84NmFuZTlVb0lOdw?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 10,
+        "headline": "Bank of Japan Signals Potential December Interest Rate Hike",
+        "summary": "The Governor of the Bank of Japan (BOJ) has indicated a high probability of an interest rate hike in December as the central bank moves toward normalizing monetary policy. This shift reflects Japan's efforts to move away from its long-standing ultra-loose monetary stance.",
+        "india_impact": "A rate hike in Japan could trigger a reversal of the 'carry trade,' where investors borrow cheap yen to invest in higher-yielding assets, including Indian markets. This could lead to volatility in capital flows and impact the INR-JPY exchange rate, affecting Indian firms with Japanese debt or trade exposure.",
+        "what_to_watch": "The official BOJ policy decision in December and the subsequent movement in the Japanese Yen against the US Dollar and INR.",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 36,
+        "headline": "Thailand's Ban on Myanmar Chemical Exports Impacts Rare Earth Supply Chains",
+        "summary": "Thailand has implemented a ban on the transit of certain chemicals into Myanmar, which is expected to disrupt the supply of rare earth elements sourced from the region. This move has triggered market concerns regarding the availability of materials critical for high-tech manufacturing.",
+        "india_impact": "As India seeks to scale its electronics and green energy manufacturing sectors under the PLI schemes, it remains dependent on global rare earth supply chains. Disruptions in these markets can increase input costs for Indian manufacturers and underscore the strategic necessity for India to secure alternative supply sources or accelerate domestic processing capabilities.",
+        "what_to_watch": "Movements in global rare earth prices and any policy announcements from the Indian Ministry of Mines regarding supply chain diversification.",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOanpTMnpJaWNsSUNrT3JxSXFrUEI4eFY0UDhYMmF3cmlsLXhxNFNmWDFvZllUR3k4dzhVZkdEaG12Rk9SR3RTY1Y5T2FRaDRUOFhSSURXU1U4WFNlVjZDZTIxWVI4ZTNtbE0tNzZERi1pNlJqM1RtQmttSXZhSEltNXFSQnBrZkZRQWJvR3pqQVJJTUZsVHZ2MjJtTlZjR0c0RGdzRlFZMHdhOGliTEw3ZEw1b0FKcG10d3h3TVdacHpsVXd0NnlvcTdReE4wOHdRejBLX2dDRXhKbm9kMHNidDBnZmVPZlNzbW9kcXIxamhwRm83aDdHMXctNmJkZ2hOU3M2TjZ1UQ?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
