@@ -2658,5 +2658,43 @@
         "topic_bucket": "China & global trade"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "date_label": "Tuesday, 01 December 2026",
+    "file": "2026-12-01.html",
+    "headline_preview": "India's GDP Growth Remains Robust, Driven by Strong Consumer Spending",
+    "stories": [
+      {
+        "candidate_index": 16,
+        "headline": "India's GDP Growth Remains Robust, Driven by Strong Consumer Spending",
+        "summary": "India's GDP growth has outperformed expectations, with recent data confirming a 7.9% expansion in the third quarter. This growth is largely underpinned by resilient domestic consumer demand, cementing India's position as one of the fastest-growing major economies globally.",
+        "india_impact": "This sustained growth trajectory increases the likelihood of the Reserve Bank of India (RBI) maintaining a hawkish stance on interest rates to manage inflationary pressures. It also reinforces investor confidence in Indian equity markets, potentially attracting further foreign institutional capital flows as global investors seek growth alternatives to China.",
+        "what_to_watch": "Upcoming RBI Monetary Policy Committee meeting minutes and subsequent inflation data (CPI) to gauge the timing of potential interest rate adjustments.",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 34,
+        "headline": "U.S. Agencies Issue Joint Warning to American Firms Operating in China",
+        "summary": "Three U.S. government agencies have issued a rare joint advisory warning American companies that complying with U.S. laws and export controls may expose them to retaliatory actions by the Chinese government. The warning highlights increasing risks related to data security, supply chain disruptions, and regulatory crackdowns within China.",
+        "india_impact": "This escalation in U.S.-China decoupling presents a strategic opportunity for India to capture 'China Plus One' manufacturing shifts. As multinational corporations face heightened compliance risks in China, India\u2019s efforts to improve its ease of doing business and infrastructure could accelerate FDI inflows into its electronics and manufacturing sectors.",
+        "what_to_watch": "Any announcements from major global tech or manufacturing firms regarding the relocation of supply chains or expansion of operations specifically into India.",
+        "source": "CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakp4YlRqQlUwMG1uNklXNWw1MTk4cC1MczhScWxHLWdCY09oRXNJRzFTYjkweHh1eElkWjljMzF3QzdzS2haQ1gwRHQ4VmhGR21WM0N4blZhbXBzZGk0aTRjdV9WckI0X0cxcEJFUHJQM1c0Szg4dFYtYXIyNlZmVVpyQllTbmtOTXNkeVpwbjdIbnZ3UGFaSGFsX1h4QUFxVkxjQ2VMakZwZ2dfblFqc2hKUUpGNUhyVmZHckFR0gHDAUFVX3lxTE55RmNnYXlXSHhFVE9mWW5ZZjZtNm5wb0s4WGhjMV9GNEtWSmxFVnpITHNxMkVIMlVDanh2Z24wdGlLaGtvOHVzWktXU2tVYjV4RTdFaGI2V1kyTDBLQnlBYVhwU2xDSjNqTnBSd2RHa0NuQk9Lc25EaGpiYUNuUlE2eDRNZzFYaS1FTklPZi1SNEhsSEFXZ0xYcXQzcG5fd3F1UFN5VnloQS0xeWEtRUlFZVNWNnQ1aFE3TDluUmxMRmgxWQ?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 0,
+        "headline": "UN Report Accuses Israel of War Crimes and Crimes Against Humanity in Lebanon",
+        "summary": "A recent UN Human Rights report has formally charged Israel with committing war crimes and crimes against humanity during its ongoing conflict with Hezbollah in Lebanon. The report cites the use of 'scorched earth' tactics and significant civilian impact as the basis for these findings.",
+        "india_impact": "The conflict in the Middle East directly impacts India through energy security, as prolonged instability in the region threatens to disrupt oil supply routes and spike global crude prices. Higher oil prices would increase India's import bill, pressure the current account deficit, and potentially weaken the Indian Rupee (INR).",
+        "what_to_watch": "Global Brent crude oil price volatility and any diplomatic statements from the Indian Ministry of External Affairs regarding the escalation of the conflict.",
+        "source": "ohchr",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2Z6eDhEU25nZU1GSk1yNEdUejB1QllJSG1lY0N3RXgzU2YxcDZ0d2Z4ck5WR2RMeGxWd3dZY2g4TVhvZ0Jfc0xsT05KSWtGcmExWGUzbW1mM3AxZXByNUpUTGhZVWpTRDUzWXllMW14VGgtSXlxXzRtb2hlOWpkcnZ2STg4bTY1T2RWY2Y1Z1o4QUcwQjRMMmFDRjEwV2JiYS1HOXdadzNydkR2eTBUWGU4VkZPakU?oc=5",
+        "topic_bucket": "Global geopolitics"
+      }
+    ]
   }
 ]
