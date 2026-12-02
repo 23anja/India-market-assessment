@@ -2696,5 +2696,43 @@
         "topic_bucket": "Global geopolitics"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "date_label": "Wednesday, 02 December 2026",
+    "file": "2026-12-02.html",
+    "headline_preview": "India maintains 7.9% GDP growth in Q2 FY 2026-27",
+    "stories": [
+      {
+        "candidate_index": 16,
+        "headline": "India maintains 7.9% GDP growth in Q2 FY 2026-27",
+        "summary": "India has retained its position as the fastest-growing major economy with a 7.9% GDP growth rate for the second quarter of the 2026-27 fiscal year. This performance is underpinned by robust domestic investment and sustained momentum in export sectors, despite global macroeconomic headwinds. Economists remain optimistic about the second half of the year, though some project a slight moderation in growth rates.",
+        "india_impact": "This growth data reinforces India's attractiveness as a destination for foreign direct investment (FDI) and portfolio flows, potentially supporting the INR against volatility. However, sustained high growth may complicate the RBI's inflation-targeting mandate, influencing future interest rate decisions and domestic credit costs.",
+        "what_to_watch": "The upcoming RBI Monetary Policy Committee (MPC) meeting and any revisions to the H2 growth outlook by major financial institutions.",
+        "source": "News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlEtTE1iTDNsRE9EYVZ3RVI3VlhqSXpZSVh2dU5ZbDJEVEhDX2JhdnJadTdlRWprbTI0bUVibmVmRVFTNVVvcFdkSjVGN1BtUW1aV2kxZVNaMkRYT256NmlqMWZ1RWROV0VaeTZYMFp3Mi1fNzBsekFIbWJSdm1La2cwbEVZNTNXSzVGRnlwMm5qaXpFcFYzaVF3QVRZcGRycHQ3QkZpTjUzdU4zRTRyamNLbU1ndGM?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 25,
+        "headline": "Indian stock markets experience sharp correction",
+        "summary": "Indian benchmark indices, including the Sensex and Nifty, witnessed a significant sell-off, with the Sensex dropping over 1,200 points in a single session. The decline wiped out approximately Rs 4 lakh crore in investor wealth, driven by a combination of profit-booking, global market sentiment, and concerns regarding valuation sustainability.",
+        "india_impact": "The sharp correction reflects a shift in risk appetite among institutional investors, which can lead to temporary capital outflows from Indian equities. For domestic retail investors, this volatility highlights the risks of high-valuation environments and may trigger a re-evaluation of asset allocation strategies in the near term.",
+        "what_to_watch": "Foreign Institutional Investor (FII) net buying/selling data over the next week to determine if this is a temporary dip or a broader trend reversal.",
+        "source": "The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5",
+        "topic_bucket": "India markets"
+      },
+      {
+        "candidate_index": 35,
+        "headline": "China projects 80% self-sufficiency in AI chips by 2028",
+        "summary": "JPMorgan projections indicate that China is accelerating its domestic semiconductor supply chain, aiming to reach 80% self-sufficiency in AI chip production by 2028. This move is a direct response to intensifying U.S. export controls and technology restrictions on advanced computing hardware.",
+        "india_impact": "As India seeks to build its own semiconductor ecosystem through the PLI scheme, China\u2019s rapid shift toward self-reliance creates a competitive landscape for global supply chain integration. India may benefit from 'China-plus-one' strategies as global firms diversify, but it also faces the challenge of competing with China's massive state-subsidized scale in the hardware sector.",
+        "what_to_watch": "Updates on U.S. export control policies and the progress of India\u2019s domestic semiconductor fabrication projects (e.g., Micron, Tata Electronics).",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vM1BkcENEdExrZGljRXZ6aFhrem9HU1Y3U2pCVE1BQUFqY1huNzlEU3YxUXhqVldDeFU5NUxLOUlzOTl5cWZSTGRWRmgzd2lOZGhhSVZPZmpnazJHbXJRVW9BTnlDa3Q4VlVoNXZyV1MyN3VETWc?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
