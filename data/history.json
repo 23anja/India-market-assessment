@@ -2734,5 +2734,43 @@
         "topic_bucket": "China & global trade"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "date_label": "Saturday, 05 December 2026",
+    "file": "2026-12-05.html",
+    "headline_preview": "OECD and RBI Revise India's FY27 GDP Growth Forecast Upward to 7.5%",
+    "stories": [
+      {
+        "candidate_index": 17,
+        "headline": "OECD and RBI Revise India's FY27 GDP Growth Forecast Upward to 7.5%",
+        "summary": "Both the OECD and the Reserve Bank of India (RBI) have raised their GDP growth projections for India for the 2026-27 fiscal year to 7.5%. This upward revision reflects continued optimism regarding India's domestic consumption and investment cycle despite global economic headwinds. The consensus aligns with the government's own optimistic outlook for the economy.",
+        "india_impact": "This upward revision serves as a signal to global institutional investors that India remains a high-growth destination, likely supporting FPI (Foreign Portfolio Investment) inflows. For domestic markets, it reinforces the 'India growth story' narrative, potentially supporting valuations in cyclical sectors like banking, infrastructure, and manufacturing.",
+        "what_to_watch": "Watch for the next quarterly GDP data release and any subsequent commentary from the RBI on inflation, which could temper this growth optimism if interest rates remain elevated for longer.",
+        "source": "Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNlNvQzN0ekVLTUxDMndVQVZPc29jUXBpenpWLS11TVNzWWttYlNaUVgzeGZzZ3E0ZUFoU19UN0dGb0FaV3JfTml4bTFtcVNwM3hxa203YzN6QTVPTUVOalZJTnFKZjk3b2JhWS1TOGp4aTl1X2lCMlUyeWhRT0NPRW9IdVlwSVhrNnJZbnB6SHhJanZEdTBadk0wRnVIbFZQd3VRempraElzS3Q0c0c3V0E3S20tX3duR3J3SWV1NGZwZjFFeVQ1dXNEQS1WanZOVVVLQ9IB2gFBVV95cUxQWVp5bURFUlkzc2VZcVc5YVMxUjMyS3BkbTN1VFUwMnJUUl9ldzVSdlBqeENGTkpSQlBqN1lqUkw4cnRtbGU5dW1FbGVEbHVWU1dRZTVXakFkby1xWmp4azlydnloc0JtdzZ4Yy1QV0J0SmhEbkZKTXh2c3NqQmVZSW93Uk10ZE5zNTVsWTBaXzl2ZlFMSUJCX1owSHBtTW9WeThxUjE2LW9iMWF2cUdnVE5nUHdJc21sZHBoZFItQ3VjTS1uOEk5X0hZZnY1ZVRqOUl6a2Y4c29LQQ?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 35,
+        "headline": "Nvidia CEO Acknowledges 'Leakages' in AI Chip Supply Chain to China",
+        "summary": "Nvidia CEO Jensen Huang has admitted that high-end AI chips are reaching China despite stringent US export controls, citing 'leakages' in the global supply chain. These chips are reportedly being smuggled into China, undermining US efforts to curb the country's access to advanced computing power necessary for military and AI development. The revelation has triggered increased scrutiny from US lawmakers regarding enforcement loopholes.",
+        "india_impact": "As India seeks to build its own sovereign AI infrastructure and attract high-end semiconductor assembly and design, it must navigate the tightening US-China tech war. India's ability to access advanced Nvidia hardware for its own 'IndiaAI' mission could be affected if the US implements even stricter, more intrusive end-user verification processes globally to plug these leaks.",
+        "what_to_watch": "Monitor US Department of Commerce updates on export control enforcement and any new 'Know Your Customer' (KYC) requirements for semiconductor distributors in Asia.",
+        "source": "Fortune India",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWVAyNHo0b2JIbVh2N0ljemdjMUlZYzl3eUdZc2o3MXpPMnpPaHZaSkpGV2MxbkFkdW9kSlN4NHNadXFzUFpSc3REUFA1NDRINE5kZTFQSFRhXzlldGZ2dUluaFdwMGRzRURteUlpaENKY1k4RUpOMGJWWXp4YWxvV1FMZ3gwNnhrbEJmS3RVSVNNZXA5cXIxQjg4eWg2Z2kyTUlwaUU4TWJhLXVKVHY0YkNnUDJKNEdHd1VpMkExT0ZyYlJLbjBCdy1HSDZ2NS1kY0R4elRnQkw5c3c2ckFkZmFZZnQwVlpDeHlDMNIB-gFBVV95cUxNa2FWZEoxZTkwcUExNUJmOXI3Rm1JeFlEQkdQWFVnV3NnU094R296VGxWcXFSMDlNaGRld29UZlM2RTgyS1ZYdEw1Q2t3VlNaWXp6Rk1HeFc3TmxIZTlWeTFmajlrZ2dEblV0RlN0MzY4eVM1TWNmbVREM3hsc3BjVDNOTlFHZmJOVll0Y2JIMkhRMFB1N29oUDhFamI5NF9FZGl6dWhZZnlMaFl5R2hoWk1IbnRXZHhzcWQwMi1rSVpEU0hyeUg1VHFUcWpPSE1aVWI0Q1JmVkd6djJVWk5JamNYMFBIbEdtU3E2UTk4bTJmX1VEWWx6VDJR?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 27,
+        "headline": "National Stock Exchange (NSE) Becomes World's Fifth-Largest Listed Exchange",
+        "summary": "The National Stock Exchange (NSE) of India has surpassed both the Nasdaq and the Hong Kong Exchanges and Clearing (HKEX) in market capitalization to become the world's fifth-largest stock exchange. This milestone reflects the massive surge in domestic retail participation, the proliferation of demat accounts, and the strong performance of Indian equities over the past few years.",
+        "india_impact": "This ranking cements India's position as a primary global financial hub and a critical component of emerging market portfolios. It increases the likelihood of higher global index weightings and attracts more passive capital flows, further deepening the liquidity of the Indian capital markets.",
+        "what_to_watch": "Watch for data on the sustainability of retail inflows and whether the NSE's valuation can maintain its momentum as the market faces potential volatility from global central bank interest rate decisions.",
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
+        "topic_bucket": "India markets"
+      }
+    ]
   }
 ]
