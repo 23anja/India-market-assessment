@@ -2772,5 +2772,43 @@
         "topic_bucket": "India markets"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "date_label": "Sunday, 06 December 2026",
+    "file": "2026-12-06.html",
+    "headline_preview": "OECD Upgrades India's GDP Growth Forecast to 7.5% for Current Fiscal Year",
+    "stories": [
+      {
+        "candidate_index": 19,
+        "headline": "OECD Upgrades India's GDP Growth Forecast to 7.5% for Current Fiscal Year",
+        "summary": "The OECD has raised its growth projection for the Indian economy to 7.5% for the current fiscal year, citing robust domestic demand and strong investment activity. This revision reflects a more optimistic outlook compared to previous estimates, positioning India as one of the fastest-growing major economies globally. The upgrade underscores the resilience of the Indian market despite broader global economic headwinds.",
+        "india_impact": "This positive revision is likely to bolster foreign institutional investor (FII) sentiment, potentially driving capital inflows into Indian equity markets. It also provides the Reserve Bank of India (RBI) with more policy flexibility, as a strong growth narrative may allow the central bank to maintain a hawkish stance on interest rates to combat persistent inflation without fearing a sharp economic slowdown.",
+        "what_to_watch": "Upcoming RBI monetary policy committee meeting minutes and the next quarterly GDP growth data release to see if the actual performance aligns with the OECD's optimistic projections.",
+        "source": "thepublicworld.com",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oalNGRmJqYnlHLWxnLTM0LUJTc2NnOF9UMDRMcVFJS01PMmxDb2drYzgzTjJka2tmYTBrMzU2SUZFNk9nOThDSFd3bDNWclhNd2tBSw?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 25,
+        "headline": "Vietnam Captures 14% of South Korean Chip Exports Amid Global Supply Chain Shifts",
+        "summary": "Vietnam has significantly increased its share of South Korean semiconductor exports, now accounting for 14% of the total. This shift highlights the ongoing diversification of global electronics manufacturing as companies seek to reduce reliance on traditional hubs like China. The trend reflects a broader realignment of supply chains in the semiconductor and hardware sectors.",
+        "india_impact": "This shift is highly relevant to India's 'Make in India' and semiconductor mission. As global firms diversify away from China, India is competing with Vietnam to become the next major electronics manufacturing hub. The data suggests that while Vietnam is currently winning in specific assembly and testing segments, India must accelerate its infrastructure and policy incentives to capture similar high-value supply chain shifts.",
+        "what_to_watch": "Updates on the progress of India's semiconductor fabrication projects (such as the Tata-PSMC facility) and any new government incentives aimed at attracting electronics assembly manufacturers currently looking to move out of China.",
+        "source": "The Korea Herald",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81Um1zWmM3M1EwMElDdGFHMlJZRmNncGkxSDBhbGk1WGFMTTVMRVM2aC1LcU1TVk1kc3RLdzdSQmtDS3ROU1RIUVlmNVNtSmZOb0F3SExicw?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 8,
+        "headline": "US Federal Reserve Maintains Interest Rates as Inflation Reaches Three-Year High",
+        "summary": "The US Federal Reserve has opted to keep interest rates steady despite recent data showing inflation hitting a three-year peak. The decision reflects a cautious approach as policymakers balance the need to curb price pressures with concerns over cooling labor market data. This 'wait-and-see' stance suggests the Fed is looking for clearer signals before committing to further rate hikes or cuts.",
+        "india_impact": "For India, a 'higher-for-longer' interest rate environment in the US strengthens the dollar and exerts pressure on the Indian Rupee (INR). This increases the cost of external commercial borrowings for Indian corporates and limits the RBI's ability to cut domestic interest rates, as doing so prematurely could lead to capital flight and currency depreciation.",
+        "what_to_watch": "The upcoming US CPI (Consumer Price Index) report and the subsequent FOMC meeting minutes, which will provide clues on the Fed's timeline for potential rate pivots in the coming year.",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      }
+    ]
   }
 ]
