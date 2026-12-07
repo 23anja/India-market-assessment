@@ -2810,5 +2810,43 @@
         "topic_bucket": "Global economy & central banks"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "date_label": "Monday, 07 December 2026",
+    "file": "2026-12-07.html",
+    "headline_preview": "Donald Trump Increases Pressure on Federal Reserve for Aggressive Rate Cuts",
+    "stories": [
+      {
+        "candidate_index": 8,
+        "headline": "Donald Trump Increases Pressure on Federal Reserve for Aggressive Rate Cuts",
+        "summary": "Former President Donald Trump has publicly demanded that the Federal Reserve implement 'giant' interest rate cuts ahead of upcoming policy meetings. This rhetoric intensifies the political scrutiny surrounding the Fed's independence and its strategy to manage inflation versus economic growth. The comments come as markets closely monitor the central bank's trajectory for the remainder of the year.",
+        "india_impact": "The Federal Reserve's interest rate decisions are the primary driver of global capital flows. If the Fed cuts rates aggressively, it typically weakens the US Dollar and encourages foreign institutional investors (FIIs) to allocate capital to emerging markets like India. Conversely, a hawkish Fed keeps the dollar strong, putting pressure on the Indian Rupee and limiting the Reserve Bank of India's (RBI) room to cut domestic rates without risking capital flight.",
+        "what_to_watch": "The upcoming Federal Open Market Committee (FOMC) meeting minutes and any subsequent statements from Chair Jerome Powell regarding the pace of future rate adjustments.",
+        "source": "Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 30,
+        "headline": "China's Export-Driven Economic Strategy and Global Supply Chain Risks",
+        "summary": "China is increasingly relying on exports to offset domestic economic imbalances, leading to a surge in low-cost goods flooding global markets. This strategy is causing friction with trading partners and forcing global supply chains to absorb the risks associated with Chinese industrial overcapacity. Analysts suggest this approach is a deliberate attempt to maintain growth while the domestic property and consumer sectors remain sluggish.",
+        "india_impact": "India is caught in a complex dynamic with China's export push. While cheaper Chinese intermediate goods can lower input costs for Indian manufacturers, the influx of subsidized finished goods threatens the 'Make in India' initiative and domestic manufacturing competitiveness. India has increasingly utilized anti-dumping duties to protect local industries from this surge, and the trade deficit with China remains a critical macroeconomic vulnerability.",
+        "what_to_watch": "Upcoming trade data from the Ministry of Commerce and any new announcements regarding anti-dumping investigations against Chinese industrial imports.",
+        "source": "Logistics Viewpoints",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmJrdF9PUDEtNVllakpfYzhOcmtSUk9hZGotY0VaR3oyMlpoTFpRb3NIZE5WcHhzZFJiMEdNQlJ5MC0yR3lxa0VHR0FndUlOYXJ5RjdsUUQ3bER1NzFBRkNTeXBsWDVaYmNMSVFzdC1LXzRUT3NVekg1TzN3dUQ4bkFYRU9wSXB1VHVGUnB1aF9EMDNzMExkeHJHZThPQS0yQ2ZRTjBjZGtqQ1NHTUFqX1BCZi1VdjAxNEJ1NEs2cEJyZ3hSNzY0ZVdDclpwZw?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 5,
+        "headline": "Rising Compensation for Quantitative Talent in India's Financial Sector",
+        "summary": "Financial institutions in India are significantly increasing compensation packages for quantitative analysts, with some new graduates now commanding salaries of $200,000. This trend reflects an intensifying 'talent war' as global banks and domestic firms compete for specialized skills in algorithmic trading, data science, and financial modeling. The surge in pay highlights the growing sophistication of India's financial markets and the high demand for tech-driven financial services.",
+        "india_impact": "This trend signals that India is becoming a high-value hub for global financial operations and R&D. While it drives up operational costs for domestic banks, it also suggests that India is successfully moving up the value chain in the services sector. This shift is likely to attract more global capital and high-end financial infrastructure to India, further integrating Indian markets into the global financial ecosystem.",
+        "what_to_watch": "Quarterly earnings reports from major Indian private banks and financial services firms to see if rising wage bills impact their operating margins.",
+        "source": "Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1p1SHBaWEZxeHY1WDRCRUd6OW9KYWxBRlVtc2lUa0M0WjFnVFJDSmE3b2k5Tzg4QlJWUFVHM0l1M0lMYVFwYXRXclNwLWdJdDh1bjJVcllUSlVCRjY1Y2JTX0s1dTJYWjVBQ09NRkNfb3lMRHlZZXA1VG1XcjZzWkJJbUVxY3ZKbnlYbDJzeXFaSEw5RU16enJOY3RMWWNNcDN3VFV4UlZVODVQYm9j?oc=5",
+        "topic_bucket": "Global geopolitics"
+      }
+    ]
   }
 ]
