@@ -2962,5 +2962,43 @@
         "topic_bucket": "China & global trade"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "date_label": "Sunday, 13 December 2026",
+    "file": "2026-12-13.html",
+    "headline_preview": "Global Oil Prices Decline as Geopolitical Tensions Ease",
+    "stories": [
+      {
+        "candidate_index": 7,
+        "headline": "Global Oil Prices Decline as Geopolitical Tensions Ease",
+        "summary": "Global oil prices dropped by approximately 6% to their lowest level since August, driven by a reduction in market concerns regarding the conflict in Iran. The easing of these regional tensions has led traders to lower the risk premium previously baked into energy prices.",
+        "india_impact": "As one of the world's largest importers of crude oil, India benefits significantly from lower global prices. A sustained decline helps narrow the current account deficit, reduces inflationary pressure on the domestic economy, and improves the fiscal position of oil marketing companies.",
+        "what_to_watch": "Monitor upcoming OPEC+ production policy meetings and any shifts in Iranian export volumes, which will determine if this price floor holds.",
+        "source": "Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcVVJU09hYmgxSUdtckVZc3RmRUtkZHZ0b0tydzFtaDB1Uzd2aVZCRElpNGg2bVI3MmljWlZ1X09lNTRaMjhybEtRLXZrSHpFVUtKckgxc3NxWTRubFBDN2ppcUd0ZDdJV3hJTnlIVHJ2OUV3YTJIZ0tUOUszY3dyRl9PU0k3bzdTZ2ZaRFE1YlkxUnU0b1RRS3FXLUdIaG5LVG1KTk1DYkJVdG1ELVpYOXdONzhDU29WbHJWY2xCbGI5NGJxXzhPYjdtZlE2X0laT1NCSnBobzJfb1XSAeABQVVfeXFMTVpWUkdzUGVpQjJOWkN3NVNwVEUzUTFVdk5YNHQxMnlCdThMbTl0NW9UVlh5ZWpYT0FsSnNIU3RJNncxLUhMX0lRZF9HYVB6VVZtekZwYVNDQ0FUSEwyMHI0V0tGakxFb21JcmwxWlJ5WnA4cTVpandwYnhNY3RZdm95T0JBWnlYTzI4eFkyLWxxMHZTMktwbE9GWEhIOS1mSmlENW9waGFVT2RPTXNKUWxlRzZPUjhUd3U4ck5Jb3NTbmQ2c3dSUEJ4SjhhTzVaVlVJdXhqMHotVUhZVzE5a0w?oc=5",
+        "topic_bucket": "Global geopolitics"
+      },
+      {
+        "candidate_index": 19,
+        "headline": "CII Proposes Fiscal Consolidation and Capex Boost for 2027-28 Budget",
+        "summary": "The Confederation of Indian Industry (CII) has recommended that the government target a 4% fiscal deficit while maintaining a robust capital expenditure of Rs 12.7 lakh crore for the upcoming 2027-28 Union Budget. The proposal aims to balance fiscal discipline with the need for continued infrastructure-led growth.",
+        "india_impact": "This proposal directly influences market expectations for the government's fiscal trajectory. A commitment to high capex supports core sectors like steel, cement, and construction, while a lower fiscal deficit target is viewed positively by foreign institutional investors (FIIs) as it helps manage government borrowing costs and sovereign bond yields.",
+        "what_to_watch": "The official Union Budget announcement in February, which will confirm the government's actual fiscal glide path and infrastructure spending priorities.",
+        "source": "ANI News",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTkZ5VkxTdVotcGJRVzdZY2M5clo4QWE5VjVoQ2dkWW11cmRtZGZERU9IbEJZeTdkSXMxNERUVHE2WkU2UmpXRnpwX29OOWRGS2FCZ3hmNWlOUjMyUzNqa01XWnZLaTJ5S0FncnFjT3ZvcmhwX2tGaDBHTnYwdkNPUGU4d2VobkxIaVZNcEREendhYU9IakltM0NwbGR3Rm04U1N5VGFkSDZ5TDg5SmJmaEpaRWt2ajlEVlhweHlUS2N4cTR4?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 32,
+        "headline": "China Reports Record Trade Surplus Driven by AI-Related Exports",
+        "summary": "China has reached a historic $1.16 trillion trade surplus, bolstered by a surge in exports fueled by the global demand for AI-related hardware and technology components. This record figure highlights the resilience of China's manufacturing sector despite broader global economic headwinds.",
+        "india_impact": "China's dominance in the global supply chain, particularly in tech and electronics, creates a competitive challenge for India's 'Make in India' initiatives. Furthermore, the massive trade surplus suggests a potential influx of low-cost Chinese goods into the Indian market, which may trigger further anti-dumping investigations or protectionist trade measures by the Indian government.",
+        "what_to_watch": "Future trade data from the Ministry of Commerce and Industry regarding import surges in electronics and industrial machinery from China.",
+        "source": "Kriptofoni",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWTZ5WjZYeUNQdzhybS1FT2RDQ2oxbmFKbjk2S0hlU293dWNXemllbHhxVjE0TmJtN2lKaTQ1MTNlbVJhUmRMMmlFS21VV01laXZwOTROOGtkZHBnZVotckpPTWtaM3VnUl8ycGdlVGpaYlhEQ3c?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
