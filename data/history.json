@@ -3038,5 +3038,43 @@
         "topic_bucket": "India economy & policy"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "date_label": "Tuesday, 15 December 2026",
+    "file": "2026-12-15.html",
+    "headline_preview": "India-US Trade Deal Signed Amid Market Volatility",
+    "stories": [
+      {
+        "candidate_index": 29,
+        "headline": "India-US Trade Deal Signed Amid Market Volatility",
+        "summary": "India and the US have signed an interim trade agreement aimed at reducing tariff barriers and setting a long-term goal of $500 billion in bilateral trade. Despite the strategic significance of the deal, Indian equity markets have shown a muted or negative reaction, reflecting investor caution regarding the immediate economic impact and broader global market trends.",
+        "india_impact": "The deal is expected to improve export competitiveness for Indian sectors like textiles, engineering goods, and pharmaceuticals by lowering US tariffs. However, the market's tepid response suggests investors are weighing these long-term gains against current macroeconomic headwinds, such as persistent inflation and potential interest rate adjustments by the RBI.",
+        "what_to_watch": "Watch for the specific implementation timelines of tariff reductions and the next RBI monetary policy committee meeting to see if trade-related growth projections influence interest rate decisions.",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZjVENWtlb05JYk9sSDEyODBiNF9qc05heUdpeEFTUm1URXo2bU9GQnpwMmF2YnhxX210Vm5vZ1VzZUczUGhRWDlLRk5DeGFwQ3Q2YXdvWER2MHdYZG5qUUlVYmNoV29kVVJBQzdkMFFUSXVNTUpWWGxNRVBmX3hQYTRfdlg5MExHVUdOcmJGN2UxWTVzRmJNbTgzUlpsRXV5M2pEd2g5UlNnajNFTGRTMlpXeVRvcThoLS1qNnpRSmVWWFFoWFZUOVk5dWVEd3RwVFNlX212MDczbGdKTEwwY2RXNTBvTVhGVGpmOEJPR2xVTHPSAfgBQVVfeXFMTzZ6elFicGx5VVc1UFZlamNZd3NnV0NUM1A0RGpraDYwcDF2cnVZYTgtNjZnMklSU3JONDFXX2M5QVBadEpNcUVRN0kxb2dXWkVabnEyVTJXdUdueFlkaE95aWlhamVhRUZ2cER4T3JUTlNzRVpRWnFSWTkwUFZaY05kbmpYWlU3MWdyYmdMQ3FLREJEd3VSc3llMWVUVjA5NWw1LVVuQzU1UXZYdk04WDhXSVRIWmdPQ2pLRnVja2tPMjdRVmlxS092bzRScHBnaG1SMFBaUHp5bXMwM3ZVUUNPQzNUcldqUnZBX1Q1RXBrblYzUjdkam0?oc=5",
+        "topic_bucket": "India markets"
+      },
+      {
+        "candidate_index": 17,
+        "headline": "Oxford Economics Upgrades India's 2027 Growth Forecast",
+        "summary": "Oxford Economics has raised its GDP growth forecast for India to 6.9% for 2027, citing resilient domestic demand and structural reforms. The report also suggests that the Reserve Bank of India (RBI) may need to implement further rate hikes to manage inflation as the economy expands.",
+        "india_impact": "This upgrade reinforces India's position as a high-growth outlier in a slowing global economy, which is critical for attracting foreign direct investment (FDI) and maintaining capital inflows. However, the warning regarding further rate hikes implies that borrowing costs for Indian corporates and consumers may remain elevated, potentially impacting credit-sensitive sectors like real estate and automobiles.",
+        "what_to_watch": "Monitor the upcoming RBI inflation data and the Union Budget 2027 for signals on how the government plans to balance fiscal consolidation with the need to sustain this growth momentum.",
+        "source": "ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmE2dlRjOHhQdmE3NVpZWFpLM203MUNuamFOYWJkeC1NdjI2a0hSMFE1UWNleWY0LXh5NEVVeVpPdDBpNk9DdFplMXFhNjdSYnFxSnYtcS1JaVZuSl9teE1vLWx4a20tR0pldVFlV1ZWaHdBb1BYYVJlZGoxUExoaHFmX3lXT1R0aVUzamJBZlhQQS1HV1ppMTJCWHJfaDNTZ1Z2QUkzR092V2RSM0tYaDV5dGE3SWdzYklDaUo1VdIBxAFBVV95cUxOV2xGZjZWVVQzT25HZG5wSWp1Qkh2X2h4MlgxbXE3MjB0X2w2cmJFYmlHdFd1ZVJ5LTJkc045SHFFNTgtOS16VFlYclR1VXVVMU5mZWdhRGVnaTlZb0NQR2t5Y19Cb1M2WWV1VU9TaXEyeXdNQ29QMlVwNFRSR3ZfUmhjU2pqbmNkN1RZeHBkRTJaSjRVX0wxY2hfWm9oMml6d3p2OFRpRUNiQzBjU0NtRy1IQXpMbkhwaTNtUmZGeG5HRUxk?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 34,
+        "headline": "Nvidia Halts Shipments of AI Chips to China",
+        "summary": "Nvidia has reportedly suspended shipments of certain AI-capable chips to China, even those previously permitted under US export controls. This move follows tightening US regulations aimed at curbing China's access to advanced semiconductor technology essential for artificial intelligence development.",
+        "india_impact": "As the US restricts China's technological advancement, India has a strategic opportunity to position itself as an alternative hub for semiconductor assembly, testing, and potentially design. However, the tightening of global supply chains could also lead to higher costs or supply shortages for Indian tech firms that rely on global hardware ecosystems for their own AI and data center infrastructure.",
+        "what_to_watch": "Watch for updates on India's semiconductor incentive schemes (PLI) and whether global chip manufacturers announce new capacity expansion plans in India to mitigate China-related geopolitical risks.",
+        "source": "electronics.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUREanVjbkdHZzQ4ai1nTmNiM0ctZ0tRN0xGU3JNTFlsR3ZpTlMydVNxMmZKcEgyZE9ZN19GWk5reWFsYldVdzkxcjVQWjNwd2RHRENYa0x3eEtVMTlxMmRaSDF2S2Y1QmVwNW5QWmw1WnZVMmF3VXpRQ0c1N0JaT1RuUG5mVXZTTDdtNWx5OEk3LXA1T3pCRE56WUxHUks4LXlLNUpiTEZZN0Vma29hVXpCYWFnQU9QYkZXWm51M2FzaHhEdElFbGcyN0ZLWHh4LTAtemt30gHbAUFVX3lxTFBmY1YwTmRGcE1XY1BldHA2MGJYMUJlSnhDc0QzOTdVMnlmSHpYOUJUOWVBM2V6N1FyWW5LMzl0R3UteXp5UlBTc292UnpWWk5KSFZVRUE2Y2o1XzE2dUt1T2E5TS1MQ3VqYjhRQ3o1cHlWSDFWT1d4UkRmU0V3c0xUUi13N3d6ZlFjVWFvQ3J4dDluLW95X1Z6QlRqLUQ3aXRMcnNtaS12NDRUdDdXbjZfNjVlSVdqUk5pcVpTcVRWU0lIMkMxVXVIM1Bka3lxZ0pYTF9kSThwVHZPZw?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
