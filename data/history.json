@@ -3076,5 +3076,43 @@
         "topic_bucket": "China & global trade"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "date_label": "Wednesday, 16 December 2026",
+    "file": "2026-12-16.html",
+    "headline_preview": "Bank Indonesia Hikes Interest Rates to Defend Rupiah",
+    "stories": [
+      {
+        "candidate_index": 13,
+        "headline": "Bank Indonesia Hikes Interest Rates to Defend Rupiah",
+        "summary": "Bank Indonesia unexpectedly raised its benchmark interest rate to stabilize the rupiah, which has faced significant downward pressure against the US dollar. This move aims to curb capital outflows and maintain macroeconomic stability amidst global market volatility. The central bank signaled that it would prioritize currency support to prevent imported inflation.",
+        "india_impact": "This highlights the broader trend of emerging market central banks struggling with a strong dollar and the 'higher-for-longer' US interest rate environment. For India, it serves as a cautionary signal for the RBI regarding the delicate balance between supporting the rupee and maintaining domestic growth, especially as foreign portfolio investors (FPIs) monitor regional currency stability when allocating capital across Asia.",
+        "what_to_watch": "The next RBI Monetary Policy Committee meeting and any shifts in the USD-INR exchange rate following US Treasury yield fluctuations.",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 1,
+        "headline": "US-China Trade Tensions Remain High Following Trump-Xi Summit",
+        "summary": "Recent high-level meetings between US and Chinese leadership failed to resolve core disputes regarding trade tariffs and access to critical technology, including rare earth minerals. Both nations remain locked in a competitive stance, with the threat of further protectionist measures looming over global supply chains. The lack of a breakthrough suggests that the current trade friction is structural rather than temporary.",
+        "india_impact": "India stands to benefit from the 'China Plus One' strategy as global firms seek to diversify manufacturing bases away from China. However, the escalation in trade wars could also lead to increased dumping of Chinese goods in neutral markets, including India, potentially hurting domestic manufacturing competitiveness. Additionally, India's strategic push to secure its own rare earth supply chains becomes more critical as global access to these resources is weaponized.",
+        "what_to_watch": "The implementation of any new US tariff announcements or retaliatory trade restrictions from Beijing following the January 10 deadline.",
+        "source": "BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRmF1XzJobXd5TTJjcXl6dkFvMWVTRktyTGZ2QTlqU1N0RzFuVlhQdnB2cTM4ZjRENEduX3dPVE0tYVJubEc2aUhoZWZzc0hFWE1pcVhpSjgyRjZEcU5GallMY3ZOd2htT1A4Q19ObERWODlvQ2FKckJMcjZQWFczdThsMUJKOEdqV0lBa0V2OGdPLWRnZXdGVDBpa0h5Y21GR0ZDMjk5N1VvTDBRRWdUd1doX0JuaXRkMEY5aDA0dUh2ZmNzbmhKU29rYVprU21ZSi0ydHN0UjhZU2JJ0gHjAUFVX3lxTFBaclpjbElRZ1F6Y1VyVkNYRkxqMGc4dHY1bzVfWXk1VlBoTFRLYnhWbmROVDd1Tlg1eUJONmRyLXNQWDlXYkFrWjlHOGYwbXl3ZHBUendHUEpFa1owQjdBa2syV1hBRTl2SVJXbzJpdWJ6M0xwNTlJalgwTGhnTTNFWkZmVEFnMjFQWldBWGZLMjF4SzBENFNQNW9SSTNjb1VKU2ltVWJ5c2p0MEZxX2RWT1JPcmdkSFBrRE5lclZpM21pMXBQZnB0UnNxeV9HTnc1ZnJMY3VCdE5feTV0eWUtNVJ3?oc=5",
+        "topic_bucket": "Global geopolitics"
+      },
+      {
+        "candidate_index": 16,
+        "headline": "RBI Maintains Repo Rate Amidst Steady Growth Projections",
+        "summary": "The Reserve Bank of India has opted to keep the repo rate unchanged, prioritizing the stability of the current economic cycle. Concurrently, the central bank projected a real GDP growth rate of 6.9% for the current fiscal year, reflecting confidence in domestic consumption and investment. This decision suggests a cautious approach to inflation management while avoiding premature tightening that could dampen growth.",
+        "india_impact": "The decision provides a stable interest rate environment for Indian corporates and retail borrowers, supporting credit growth and domestic demand. It also signals to equity markets that the central bank is focused on long-term stability rather than reactive policy shifts, which helps in anchoring inflation expectations and maintaining a predictable cost of capital for Indian businesses.",
+        "what_to_watch": "Upcoming CPI inflation data prints and any revisions to the RBI's growth outlook in the next quarterly policy review.",
+        "source": "News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGFSNzg0VzlJdnMwYWh2TzliX3libXhnd0pFajdsbW05R3dZU3Y5V3BjRU5uV2Q0aDVOZWZNX3dDdHpvNXpGOXRTQlNnQVRScklzNU5QdjVmV2YzOWlFVWZXMXFSZWxscFJIdFY0UHhleHZreWhkRmhqNGpCeTBYTVlpZ3AxcFN5X0h6SkFqSHJzSTBhWER6N1lkQXB3cnlLRXU4TF95ZjNWdC01XzBkTm0zOGN3RmpXc1lQSkdR?oc=5",
+        "topic_bucket": "India economy & policy"
+      }
+    ]
   }
 ]
