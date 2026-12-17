@@ -3114,5 +3114,43 @@
         "topic_bucket": "India economy & policy"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "date_label": "Thursday, 17 December 2026",
+    "file": "2026-12-17.html",
+    "headline_preview": "Indonesia Central Bank Hikes Rates to Stabilize Rupiah",
+    "stories": [
+      {
+        "candidate_index": 12,
+        "headline": "Indonesia Central Bank Hikes Rates to Stabilize Rupiah",
+        "summary": "Bank Indonesia unexpectedly raised interest rates to defend the rupiah, which has faced significant downward pressure against the US dollar. The move is intended to curb capital outflows and stabilize the currency amid broader regional market volatility.",
+        "india_impact": "This highlights the 'dollar strength' pressure currently affecting emerging market currencies, including the Indian Rupee (INR). As regional peers tighten policy to defend their currencies, the Reserve Bank of India (RBI) faces increased pressure to maintain interest rate differentials to prevent excessive INR depreciation and imported inflation.",
+        "what_to_watch": "The upcoming RBI Monetary Policy Committee meeting and the trajectory of the US Dollar Index (DXY) to see if India follows suit with defensive monetary tightening.",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 19,
+        "headline": "India Finalizes Three Major Trade Pacts in One Week",
+        "summary": "The Indian government has concluded three significant trade agreements with the US, EU, and Canada within a six-day window. These deals, which cover economies representing roughly 50% of global GDP, mark a major shift toward deeper integration with developed markets.",
+        "india_impact": "These agreements are expected to boost Indian exports in sectors like textiles, pharmaceuticals, and engineering by reducing tariff barriers. Long-term, this pivot aims to attract higher foreign direct investment (FDI) and integrate Indian manufacturing more deeply into global supply chains, potentially offsetting domestic consumption slowdowns.",
+        "what_to_watch": "The specific implementation timelines and the impact on India's trade deficit figures in the next two quarters.",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzlRTnRZNGFpcF9Md1h0Xy03N2xHQkpyUWtjbjJacUkzMTRqNG5SLW05cGVRV05fTzUwMDUtcW1LZ293TDRGSnBrMGc3bTVOUTd5QlRkX0JxWFhtZmlQWTNXN3dLMi1UQjJDQ1RDRHB3LVlTWFp3V3NQaV9oVjFod19UTHMxTmg4YmNSMkxYSkF2U203Ym80WGFNcWdBelNRTlpsMndRa1VMUlJoUS1udTktd3hYMV9wQk55aC1tNktkd3VpY2VYM2ZUZWF1RVpJbG5QUHVkdXhHbk93SWd3cUluSlFpdGNkMXFxUTVsbUMyVHJxQ3dPRA?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 33,
+        "headline": "Trump Signals Potential Easing of Semiconductor Export Restrictions to China",
+        "summary": "Reports indicate that Donald Trump has expressed a willingness to increase US semiconductor exports to China during discussions with President Xi Jinping. This stance potentially conflicts with existing US Congressional efforts to tighten technology export controls on national security grounds.",
+        "india_impact": "India's 'China Plus One' strategy relies heavily on the US maintaining strict tech-containment policies against China, which encourages global firms to relocate manufacturing to India. A sudden US policy reversal on chip exports could disrupt global supply chain shifts and reduce the urgency for firms to diversify their manufacturing base away from China.",
+        "what_to_watch": "Legislative developments in the US Congress regarding the proposed ban on AI chip exports to China, which will signal whether the administration's rhetoric translates into actual policy.",
+        "source": "NDTV",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTlGUVRzdXFSemhRVzhVMVZBY3BrbDRCSG1UaXV6OFRxZGxHWTh6ZTJfMFl0Q2Exa2JlZ0IwTGF1eS00MXNLUURsRDYxc3Jfb2ZUcGgyQXlhY3RBQ1h0cE5sVHVpcFhBemNrNXQ5NnlVbzRMYzhvcGhHeEFfMm10TzMzdGwyOS0wcHFSRW92UDJ5aXZISzVfR195amZ1RkZmelJOZnFoVWRSa0Nw0gG0AUFVX3lxTE02QmFyZnItTmFuVW9OeTdxNTFCSW0wYlJTbFlvUlo0RUFYRE92WFpNNzFtbldBV01MM3ZOQ180ZDhKZnJlTmwtUHNoT25sY0wtZXo1MlZtZkx2UVM5OXBZX19pdUJwbFU0UmtfbHhzN3dUblNUMUJKZ0xVSENOSDQ0NG5FdlE5ZmtmYjhsam5uNl9MT0JRZ0lIUnBJQ0tQanNGVk10dWQ0TmpBLUNCNjZ5ck9NZQ?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
