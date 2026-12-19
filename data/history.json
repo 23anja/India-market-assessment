@@ -3190,5 +3190,43 @@
         "topic_bucket": "India economy & policy"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "date_label": "Saturday, 19 December 2026",
+    "file": "2026-12-19.html",
+    "headline_preview": "Federal Reserve Evaluating Future of Interest Rate Signaling",
+    "stories": [
+      {
+        "candidate_index": 8,
+        "headline": "Federal Reserve Evaluating Future of Interest Rate Signaling",
+        "summary": "The U.S. Federal Reserve is actively reviewing its communication strategy, specifically considering alternatives to the 'dot plot' which has historically provided a visual representation of policymakers' interest rate projections. This shift aims to improve market transparency and reduce volatility caused by misinterpretations of the central bank's future policy path. The move reflects a broader effort to adapt monetary policy signaling to an increasingly complex and data-dependent economic environment.",
+        "india_impact": "As the global anchor for capital flows, any change in Fed communication directly influences the Reserve Bank of India's (RBI) interest rate strategy. A more predictable Fed helps stabilize the INR and reduces the risk of sudden capital flight from Indian equity and debt markets, allowing the RBI greater autonomy in managing domestic liquidity and inflation.",
+        "what_to_watch": "The upcoming FOMC meeting minutes and speeches by Fed officials for specific details on the proposed replacement for the dot plot.",
+        "source": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 32,
+        "headline": "China's GDP Growth Falls Below 5% Amid Export Record",
+        "summary": "China's economic growth has dipped below the 5% threshold for the first time in recent years, signaling a structural slowdown despite a record-breaking performance in monthly exports. The divergence highlights a domestic economy struggling with weak consumer demand and property sector issues, even as Chinese manufacturers maintain aggressive global export volumes. This trend underscores the challenges Beijing faces in pivoting toward a consumption-led growth model.",
+        "india_impact": "China's economic slowdown creates a dual-edged sword for India: it may lead to a surge in 'dumped' Chinese goods in the Indian market, pressuring domestic manufacturing, but it also offers an opportunity for India to capture global supply chain shifts as multinational firms accelerate their 'China Plus One' diversification strategies.",
+        "what_to_watch": "Upcoming Chinese industrial output data and any new anti-dumping duty announcements from the Indian Ministry of Commerce.",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xaXRiUTc3bGlkbGpUWV9pQkc4LU5FcjBiNkM3S1FfZ001VWtiUndlbERySXhjSG9jZHRjSjhoQ0h1anJyWUM1RzZSNmQ2aF9sVi1WbzlSd2h2WWM?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 39,
+        "headline": "Proposed India-US Supply Chain Fund to Reduce Dependency on China",
+        "summary": "A new initiative has been proposed to establish a dedicated India-US supply chain fund aimed at reducing global reliance on Chinese manufacturing. The fund is designed to incentivize the relocation of critical industrial and technological production lines to India, fostering deeper bilateral integration in strategic sectors. This effort aligns with broader geopolitical goals to secure supply chains against potential disruptions.",
+        "india_impact": "This fund directly supports India's 'Make in India' initiative by providing the capital and policy framework necessary to attract high-tech manufacturing. It is a significant strategic move that could accelerate foreign direct investment (FDI) inflows into India's electronics and semiconductor sectors, potentially boosting long-term export capacity.",
+        "what_to_watch": "Formalization of the fund's structure and the specific sectors or companies eligible for initial capital allocation.",
+        "source": "Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5xekZOZXJ0U1hNZzFOdmZTTDlhdm5BMDh4NXVqRnlrM2J5UUt3X1A0UHhSSkwwSGhwdWJj?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
