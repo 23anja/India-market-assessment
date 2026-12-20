@@ -3228,5 +3228,43 @@
         "topic_bucket": "China & global trade"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "date_label": "Sunday, 20 December 2026",
+    "file": "2026-12-20.html",
+    "headline_preview": "US Imposes Broad Ban on Chinese-Connected Vehicles",
+    "stories": [
+      {
+        "candidate_index": 0,
+        "headline": "US Imposes Broad Ban on Chinese-Connected Vehicles",
+        "summary": "The United States has moved to ban vehicles containing Chinese-made software and hardware, citing national security risks related to data collection and connectivity. This policy aims to decouple the American automotive supply chain from Chinese technology, effectively closing the US market to Chinese-branded vehicles and their components.",
+        "india_impact": "India is currently positioning itself as a global manufacturing hub, including in the EV and automotive electronics space. As the US restricts Chinese supply chains, India has a strategic opportunity to attract 'China-plus-one' manufacturing investments, provided it can scale its own component ecosystem to meet global standards.",
+        "what_to_watch": "Monitor the specific list of banned software/hardware components and how global automakers with operations in both China and India adjust their supply chain sourcing to remain compliant with US regulations.",
+        "source": "Modern Diplomacy",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVcyMTMyQUpBYWlOVm9TNmFHQTlTUUMxQ3d5cFBsN1JXLUR2NFdjTWdqendoUFBjSERlRVJGWG1xSjRKVHFpZE5DVkFvRnBmYjNwcE1Na1NrSG5ZQUdyd29oZDVLWFc4X2FOU2pLdTJVTGgzNzJmOHdzUkY0LXFSOWNQRHNCZURzR2pxN0I1a3JKSzM2OVAwMXhlTWcya2R5ME1JQVg0UldCU0xnOEpGN3JwdUNMTS1OVWs3Z2xwZmU?oc=5",
+        "topic_bucket": "Global geopolitics"
+      },
+      {
+        "candidate_index": 22,
+        "headline": "Concerns Over High Taxation in India's Futures Market",
+        "summary": "Prominent Indian market figures, including Nithin Kamath, have raised concerns that high tax burdens are negatively impacting liquidity and participation in India's derivatives markets. The critique suggests that the current fiscal structure may be deterring retail and institutional engagement, potentially leading to market inefficiencies.",
+        "india_impact": "The derivatives segment is a massive driver of volume on Indian exchanges like the NSE and BSE. A slowdown in this sector directly impacts the profitability of domestic brokerage firms and reduces the overall depth of the Indian capital market, which is vital for corporate fundraising and liquidity.",
+        "what_to_watch": "Look for any potential adjustments to Securities Transaction Tax (STT) or other trading-related levies in the upcoming Union Budget, which would signal whether the government intends to address these liquidity concerns.",
+        "source": "Billionaires.Africa",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUNDS3FCQjI3bUVzdkIwbkxyU19MbVpjV0hING5HdTBFSXdVcV9ZX1JsNktaTGFka25Sbk5MbHFYWXhzZk1wVm5tMG9nUy1vVmRFdzl0bjNBZWhJWk1HQUZwU1NUQmxRM0xmSE1CbHBSa3N0b2w0UEY3UkVDdHZpSWpYQ1pzTHV5R3hILWxfcjZBcm50bXhCbnRzamFKZ1dabGJReVZ0X25WQjFDalo0NlBvYnd0bENVeFg2SDNZX0lFQndXS0EzdjRUVXlDc1V5bjIzRWNB?oc=5",
+        "topic_bucket": "India markets"
+      },
+      {
+        "candidate_index": 25,
+        "headline": "China Expands Strategic Port Infrastructure in Peru",
+        "summary": "China has successfully operationalized significant port investments in Peru, creating a direct maritime channel for the extraction and export of critical minerals. This project is part of a broader strategy to secure supply chains for raw materials essential to China's high-tech manufacturing sectors.",
+        "india_impact": "This development underscores China's aggressive pursuit of resource security in the Global South, a region where India is also attempting to deepen diplomatic and economic ties. It highlights the competitive pressure India faces in securing long-term access to critical minerals needed for its own energy transition and industrial growth.",
+        "what_to_watch": "Observe India's progress in its own critical mineral partnerships, particularly through the Minerals Security Partnership (MSP) and bilateral agreements with resource-rich nations in South America and Africa.",
+        "source": "South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcDhrQS1ZRllLWThyQTNQQWNGS19xaWVCcVgwWmZHRXF3MzJoc2hvWDE2bzlndjBSdld2Y0R0QXZ6cVdVM1hmdmxfazE2R3ZQejBZZmEwMDUxdE0xUmVONG9MTGZ3YTAwckdSMkd4eHpHdWxCOVU2TkFHS0dRZTRheDRSWks0MVRYa0d3ekxTVUJ5ak13MjVzNWxGN3BRSGZ5SFVpTGVuT2FGaHlVb0FHT3ljSFRIclA1VFV6TjdrZng4eDdGVmR0MHNR0gHKAUFVX3lxTE04ZEpYdE11VHJZNzROVDhwTHpUZ1FtdlhpMFJ4T043NE5aVHhkMXNCcHhRcXFKS0pHVHVfdzFzQUk5MzlNei12UEpyWjNvT3VTazEtZUtPYjV1Y3h1LWxwYmVPU05mYTFBT2xUMTFRS1czY2VIUUphb1prOXBPTEU0RG5ZWnd2RlVNN2dSRVZrSVlvTjVQSDZwSHhNcXZTSTJYbldqS3ZtUUl4REttSU4ySFhDTU9MdXA4MU0xVDhtSDBVOXJyRjB0R2c?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
