@@ -3342,5 +3342,43 @@
         "topic_bucket": "India economy & policy"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "date_label": "Friday, 25 December 2026",
+    "file": "2026-12-25.html",
+    "headline_preview": "Trump to sign legislation restricting AI chip exports to China",
+    "stories": [
+      {
+        "candidate_index": 32,
+        "headline": "Trump to sign legislation restricting AI chip exports to China",
+        "summary": "President-elect Trump is set to sign a bill that tightens restrictions on the export of advanced AI chips to China while retaining executive discretion over enforcement. This move marks a significant escalation in the US-China technology rivalry, aiming to curb Beijing's progress in artificial intelligence and high-performance computing. China has responded by criticizing the measures as irrational and is reportedly weighing potential retaliatory actions, including curbs on rare earth mineral exports.",
+        "india_impact": "This escalation presents a double-edged sword for India. While it may accelerate the 'China Plus One' strategy, encouraging global electronics manufacturers to shift supply chains to India, it also threatens to disrupt global tech supply chains and increase costs for Indian firms reliant on advanced hardware. Furthermore, if China retaliates with rare earth export controls, it could impact India's nascent EV and electronics manufacturing sectors, which are currently dependent on imported critical minerals.",
+        "what_to_watch": "Monitor the specific list of restricted technologies and the extent of China's retaliatory measures regarding rare earth minerals, which would signal the severity of the trade friction.",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcEt1RUtjWm1WeC1GanVYckRVZ2Fxc0hqb0dVU2dXWkQ5SFczcDdJblplOFpVS1oyOC1EeVMzWHlPY3ZSNVEwalBpaUtBeHJGU2hoZFF1UHAzakFTQ1lZS0JuSDlKdXgtemVpNzJObkxMRnpLTDFwX19nMzBNOTFQTnVnWWxNdm9FTnRNWmppYU9Na1ZndEMwRUFKV1h2LU1HNDV1dEplbmoyUEM3b083SERpdnp0aHZDRWpwMzZyei0xWTBfdG4xUXdYdVBlU3h1cWt0TnU3OHktWXpXYndaWEY2RDVNOGVGMlNvTFBRcjlySlZHS3hBQkhoSmFmdGJmTzlac9IBigJBVV95cUxNMTRnNHlDT2pZSG12b1R4U3ZHRDliN1QtV2lpZDZRRHFpaFFEVmplcEkzOUNhNUxJUnp5Q1VOU2Y3d3FxTnB2dGNpc0ZRcnIySm9PUGVZaldYOUJ5SXhUdUNMeWhZRFVIQ2k0b3R4ZDJjak9udkRTY1o4dVJUOG9HV0huWXhvaDdCV1BwWGRQei1OdmY0T1BMWEY2MkppenljRlloQjdEN09xLTQ4VW9aRnJCdnd1eFVFQ3NsakRtLWxkaklOMENyQy1GSml2Z3NuZ3F2QTVoa19fSmJwSnRLS2wxcGtfN1YwcUlHZTJNa3Z5R3Q0V0tsUnRxdFZ3ek9ZMWpBWnhtNDZZUQ?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 20,
+        "headline": "RBI reports broadening inflation pressures despite strong GDP growth",
+        "summary": "The Reserve Bank of India's (RBI) latest bulletin indicates that while the economy remains resilient with a projected FY27 GDP growth of 7.5%, inflationary pressures are becoming more entrenched and broad-based. The central bank has expressed concern over the persistence of these price increases, suggesting that the path to the target inflation rate may be more challenging than previously anticipated.",
+        "india_impact": "Persistent inflation limits the RBI's ability to cut interest rates, keeping borrowing costs high for Indian businesses and consumers. This environment impacts capital expenditure cycles and may dampen equity market sentiment, as high rates compress corporate margins and reduce the attractiveness of riskier assets compared to fixed-income instruments.",
+        "what_to_watch": "Watch for the next Monetary Policy Committee (MPC) meeting minutes and upcoming CPI data to see if the RBI shifts toward a more hawkish stance or maintains current rates to combat the 'broad-based' price rise.",
+        "source": "Fortune India",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVzdzWVFvVXpqVjJVeXZvVXBFZ1BId1BqRVVGaXJxQVVIdTBlX0VxWjdybVJ6T1hXMWRfb3kzWWUzdGh3ZzlzMnFmVDFORllVaEJGc3UzUVdJS1lsV3JzdF84ZlNmVVlqNWduM0dRR1RvTVM0MGlaalQ1dlNUSDUwVWxuQUk1d0tEbDd3OEhMbG1hcS1wenJISDZiN0c5NUpzTktTZlZ4WGM5aGtmOWU5TnZVY0FGYzI4ZnhIdU9SM0xadDJTcGFycWJDUDJaZFFocVVaUHNzRdIB5AFBVV95cUxPYUJraFp3YjUwZFdRYVhDSDUwSVpFaFctX1ZjVkU2MU42b2l3aW9GMnZieWhTQ3M5cjZuZkxPM1Z0MUJCdHZnOGNWVGxNaVEwRl9uMlZmandVZHNfQ3JudUFGSzBHcHliSUlvbHJrbHdyYThELXBoaWVOMVEtaGhhTjZCLWs4aFhONXpBUVBEWjVmUW8yTmgtTWtMY25FS1JjYjVXa2hzY2dULWVTR29hQ3F2YWp6QVI2cEh0akNiRVhQYjNibmdoSGpTd3pWS21fR3VVaVV4NWZvNGRaTEF6dXVTYnY?oc=5",
+        "topic_bucket": "India economy & policy"
+      },
+      {
+        "candidate_index": 21,
+        "headline": "Fiscal challenges mount for India with 8th Pay Commission on the horizon",
+        "summary": "The Indian government faces a complex fiscal balancing act as it targets a 4% fiscal deficit while preparing for the implementation of the 8th Pay Commission. The commission is expected to lead to a significant increase in the government's wage and pension bill, creating pressure on the central budget.",
+        "india_impact": "A higher-than-expected fiscal deficit could lead to increased government borrowing, potentially putting upward pressure on bond yields and crowding out private investment. For the equity markets, this raises concerns about the government's ability to sustain capital expenditure, which has been a primary driver of recent economic growth, and could influence the sovereign credit rating outlook.",
+        "what_to_watch": "Look for details in the upcoming Union Budget 2027 regarding the allocation for the 8th Pay Commission and the government's strategy to maintain its fiscal consolidation roadmap.",
+        "source": "Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONjlFUlJtb3pHSHpsbE1NcEptX2M5NDZWNVNadmlBd0tFTGI2WDByZFpnVlZJOFZSOWxnRm4tdTRJMzBHUHRrX3NTX0pHbk9BZklzWkZxYmxaZEtHMkNLcXJ2bEgwdUZBelFHLXZRbmtxRThZdTUwd3p4dWNRcldGZDBDOWJ0RzZ6ZVliZ0xQaWgteUhycDhmWmwzX2dzdTBaOVJUSkEtNldzazJONFBSeG9GNWFJd25TTm42S1Nhc0o2cnJxcGprMkpRems?oc=5",
+        "topic_bucket": "India economy & policy"
+      }
+    ]
   }
 ]
