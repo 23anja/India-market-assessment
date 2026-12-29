@@ -3494,5 +3494,43 @@
         "topic_bucket": "India economy & policy"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "date_label": "Tuesday, 29 December 2026",
+    "file": "2026-12-29.html",
+    "headline_preview": "US Chip Export Curbs on China Become Law",
+    "stories": [
+      {
+        "candidate_index": 32,
+        "headline": "US Chip Export Curbs on China Become Law",
+        "summary": "The United States has moved forward with legislative export controls targeting advanced semiconductor technology destined for China. This policy aims to restrict China's access to cutting-edge chips and manufacturing equipment, significantly impacting major US semiconductor firms like Nvidia, AMD, and Intel. The move marks a formalization of trade barriers that have been escalating between the two global powers.",
+        "india_impact": "This policy presents a dual-edged sword for India. While it accelerates the 'China Plus One' strategy, potentially pushing global supply chains and semiconductor assembly and testing (OSAT) units toward India, it also risks broader volatility in global tech supply chains. Indian firms reliant on imported high-end chips for AI and data center infrastructure may face increased costs or supply delays as global chip availability tightens.",
+        "what_to_watch": "Monitor the specific list of restricted technologies and the extent to which US allies (like Japan and the Netherlands) align their own export controls with these new US statutes.",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkZUaVBOUFlnT25TNzQ2aTEyWW9ycGsxQ1UzN0EzOFBtdmxzdTU2bmpNc18teUxzVUk2Z3dXVzV2STFQMmlnQm9LSFU1MXZTYjNzdlBLVUFTM2NxYk9FcmdpdWZWVjBIaG5lck5wU2l0aXRXbmcxel9oejJadGRlVGF2ZEFCMDFISi1ZTGdjYThRdkU5YXcxQTJfVlZvZXc3NjNSczVldnN6ZjdBWlhZQTh4bDhWby02VlA1ck8zdERaWDFLZkVOVVFPTmpqQjhUZkY4UVphMEJicDNaTU9LV0tR?oc=5",
+        "topic_bucket": "China & global trade"
+      },
+      {
+        "candidate_index": 8,
+        "headline": "Trump Escalates Rhetoric Against Federal Reserve Independence",
+        "summary": "President Trump has publicly labeled the US Federal Reserve as a more dangerous enemy to the United States than China or Russia, intensifying his criticism of the central bank's interest rate policies. This rhetoric challenges the traditional independence of the Fed and signals a potential shift in how monetary policy may be influenced by executive pressure in the coming term. The comments have sparked concerns regarding market stability and the future trajectory of US interest rates.",
+        "india_impact": "For India, the primary transmission mechanism is the US Dollar and global capital flows. If the Fed's independence is perceived to be compromised, it could lead to increased volatility in the USD/INR exchange rate and higher US Treasury yields. This would force the Reserve Bank of India (RBI) to navigate a difficult path between supporting the rupee and maintaining domestic growth, as foreign institutional investors (FIIs) may pull capital from emerging markets if US monetary policy becomes unpredictable.",
+        "what_to_watch": "Watch for any formal administrative actions or legislative proposals aimed at restructuring the Fed's mandate or leadership, which would be a major signal to global bond markets.",
+        "source": "Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 20,
+        "headline": "Economists Forecast 7.5% GDP Growth for India in FY27",
+        "summary": "A recent FICCI survey of economists projects India's GDP growth to reach 7.5% for the 2027 fiscal year, with inflation expected to average around 5.3%. This outlook reflects a generally optimistic consensus regarding India's resilience amid global economic headwinds and domestic policy shifts. The forecast suggests that despite global volatility, India's internal consumption and investment cycles remain robust.",
+        "india_impact": "This growth projection is critical for foreign direct investment (FDI) and domestic equity market valuations. A 7.5% growth rate supports the 'India growth story' narrative, which is essential for maintaining the current premium valuations in the Nifty 50 and Sensex. However, the projected 5.3% inflation rate suggests that the RBI may need to maintain a higher-for-longer interest rate regime, which could dampen credit growth for interest-sensitive sectors like real estate and automobiles.",
+        "what_to_watch": "Watch for the upcoming quarterly GDP data releases and the RBI's next monetary policy committee (MPC) meeting to see if actual inflation trends align with the 5.3% average forecast.",
+        "source": "ET Manufacturing",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUWIzNVZEMUtJUk9RaU5mMzV4RFZXRXh6UUFOOVdWVEx2UGpvVDRHd0pGRkZyYkVoSmFVdF85UXdzcW5IRVNVeS04Mi1pRXVvcERKZ0hWTWpQUm1qcWl4czl0Z2hydTlKSFVrOE1xNk9HVENxVmNwSDRrLVc4UlhTN0xKWXV5dDh1R3h5QjZFRHRXbGRHajBPT1VFN01IbFVLT3Z5Y2pLeEloc3Npa0t6WG5PVVpub2VhQWlpWkFDT0lveGVabXZySFJCNkxZejYyTkMzbklyUzAtQU5Ga2RGU1B0SGtfNmZyQUFVSkVvdk0zZ9IB9wFBVV95cUxORG0xU1ZqRERZM1BRR29XbkVycVRRdWMzMGhNOVI0bXJIRU81bUcyZ3dZUEpLdV8xeG1oUDZqTVFQMUc4S2VETWRGdmZSZ3AwSTh4cU5Zckh6VVdLTlNaaXBTWHV0S2NwV1BTbmJBM2Z4MnpZU3lhbzFyaDBHNms0a2w1XzFZTjZhNFp4VzZDYjlkOTlMUnIyUzU0d2JkMHFMRFQzeFBkaW0yX3BQVnBIQUVkUVplekczVW5xWFZPa3hva1pXZ3ppRFdWazdEQndNQlBRSWVPb3lNN2hNYmtzRnV3b3lLVFpwTDVBbk1oVEFhV3JmVnNN?oc=5",
+        "topic_bucket": "India economy & policy"
+      }
+    ]
   }
 ]
