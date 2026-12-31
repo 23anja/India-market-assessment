@@ -3570,5 +3570,43 @@
         "topic_bucket": "Global geopolitics"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "date_label": "Thursday, 31 December 2026",
+    "file": "2026-12-31.html",
+    "headline_preview": "US Imposes Long-term Ban on Chinese Vehicles",
+    "stories": [
+      {
+        "candidate_index": 0,
+        "headline": "US Imposes Long-term Ban on Chinese Vehicles",
+        "summary": "The United States has enacted a sweeping ban on the import and sale of Chinese-manufactured vehicles, effective through 2042, citing national security concerns regarding data privacy and connected vehicle technology. This move represents a significant escalation in the ongoing trade and technology decoupling between the two largest global economies.",
+        "india_impact": "For India, this creates a complex opportunity and risk. As the US closes its market to Chinese EVs, Chinese manufacturers may aggressively pivot to emerging markets like India to offload excess capacity, potentially pressuring domestic Indian automakers. Conversely, it accelerates the global 'China Plus One' strategy, potentially encouraging more global automotive supply chains to relocate to India to avoid US-China trade friction.",
+        "what_to_watch": "Monitor Indian government policy on EV import duties and the potential for new anti-dumping investigations against Chinese automotive components.",
+        "source": "Firstpost",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFoyLWhYWGhIZWo2VjdRZ1ZYZm5rTllzUGFqZHJtdEFUVXBZanAzN0JIYVVNWHdtWnZaVVlOcW9ncV9XSk5RRW1oS0hDd3dEeC1HWXJ4bHZub0FsVkduUjhmQzlZZW1lc043RUd6VVVnOE4tRFdJXzMzV1N1cFFkZmg2N3I3RjJyNVJrUGJKUXNQXzFSTi1ZOG9acTZiZXVKNkVJOGpPOXN1TmfSAbABQVVfeXFMTjZEVDRLS1JFOUtfRDdGQnNFbTZSeVZXQ2VIa0IzUEVSV0JwOGNkb0Z5RzBHVEJUMlRkRkQwVmF3ZGQ2Tm93OGRVT2NmaG5IQXROd1ZmeUdWbXJ6VWVMc284blY1elZWcDh2N2pqN193MVNEYWM1VWh0NmlGU21DVy02NEV3WHBkR2VOQWpWT0NwV2tiM29RTlRQX19wdXJPTlgtZXJZMHRpTDExWHZRZG0?oc=5",
+        "topic_bucket": "Global geopolitics"
+      },
+      {
+        "candidate_index": 8,
+        "headline": "US Federal Reserve Minutes Signal Persistent Inflation Concerns",
+        "summary": "Recent Federal Reserve meeting minutes indicate that officials remain concerned that progress toward their 2% inflation target has stalled, leading to a consensus that further interest rate increases may be necessary. The tone of the minutes suggests a more hawkish stance than markets had previously anticipated for the coming months.",
+        "india_impact": "A 'higher-for-longer' US interest rate environment puts significant pressure on the Indian Rupee (INR) as capital flows back toward US dollar-denominated assets. This limits the Reserve Bank of India's (RBI) room to maneuver on domestic interest rates, as cutting rates while the Fed is hiking could lead to further currency depreciation and imported inflation.",
+        "what_to_watch": "The upcoming US Consumer Price Index (CPI) data and the next Federal Open Market Committee (FOMC) interest rate decision.",
+        "source": "WSJ",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 20,
+        "headline": "RBI Raises Concerns Over Rising Indian Household Debt",
+        "summary": "The Reserve Bank of India has flagged a concerning increase in household debt, which has reached 45.9% of GDP. The central bank specifically highlighted the risks associated with the proliferation of unsecured, multiple-source loans, which threaten the long-term repayment capacity of retail borrowers.",
+        "india_impact": "This is a critical signal for the Indian banking and NBFC (Non-Banking Financial Company) sectors. If the RBI implements stricter macro-prudential norms or higher risk weights on unsecured lending to curb this growth, it will directly impact the credit growth and net interest margins of banks heavily exposed to retail lending.",
+        "what_to_watch": "Future RBI circulars regarding retail loan underwriting standards and any changes to risk-weighting on consumer credit.",
+        "source": "LinkedIn",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1Rxa2w0R0tENC1Md2dMaGlrRHNhZjJ1c19mbzdGY3Vuc09RbUhHVnlKRXJacUFnVk9zRmNFcEhMTGt3SlZJZk9XR2JTM0hpUExYUmFJQktVSThkd1hDcHZST3hXbTlMeHpKRjRSdU5GVFR0TGJzNDJaQ29xUVZwWHZWV2Jxd3RHUmlsWTF5NGtJTFBwMFVja09HMkRUeEIteUFJNVpTRVAzZE9UalVmNl93?oc=5",
+        "topic_bucket": "India economy & policy"
+      }
+    ]
   }
 ]
