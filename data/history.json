@@ -3608,5 +3608,43 @@
         "topic_bucket": "India economy & policy"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "date_label": "Friday, 01 January 2027",
+    "file": "2027-01-01.html",
+    "headline_preview": "US Imposes 35% Tariff on Canadian Automobiles and Parts",
+    "stories": [
+      {
+        "candidate_index": 1,
+        "headline": "US Imposes 35% Tariff on Canadian Automobiles and Parts",
+        "summary": "The United States has announced a 35% tariff on automotive imports from Canada, marking a significant escalation in North American trade tensions. This move, aimed at protecting domestic manufacturing, represents a departure from previous trade agreements and signals a more protectionist stance by the US administration.",
+        "india_impact": "This escalation creates uncertainty for global automotive supply chains, which are deeply integrated. For India, this could pressure domestic auto-component manufacturers who export to North America to navigate shifting regulatory requirements and potential retaliatory tariffs, while also highlighting the risks of relying on trade-sensitive global markets.",
+        "what_to_watch": "Monitor the Canadian government's retaliatory measures and any potential exemptions or negotiations that might mitigate the impact on the integrated North American auto sector.",
+        "source": "Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
+        "topic_bucket": "Global geopolitics"
+      },
+      {
+        "candidate_index": 8,
+        "headline": "US Federal Reserve Hikes Interest Rates with Further Increases Expected",
+        "summary": "The US Federal Reserve has implemented another interest rate hike and signaled that at least two additional increases are expected throughout 2027. This policy path is designed to combat persistent inflationary pressures within the US economy.",
+        "india_impact": "Higher US interest rates typically strengthen the US Dollar, leading to capital outflows from emerging markets like India as investors seek higher yields in safer assets. This puts downward pressure on the Indian Rupee (INR) and forces the Reserve Bank of India (RBI) to balance domestic growth needs against the necessity of maintaining currency stability and managing imported inflation.",
+        "what_to_watch": "Watch for the next FOMC meeting minutes and US inflation data (CPI/PCE), which will dictate whether the Fed maintains its hawkish trajectory or pivots.",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+        "topic_bucket": "Global economy & central banks"
+      },
+      {
+        "candidate_index": 34,
+        "headline": "India's Electronics Industry Faces Supply Chain Risks from Chinese Export Curbs",
+        "summary": "India's growing electronics manufacturing sector is facing increased supply chain vulnerabilities due to new export restrictions imposed by China. These curbs limit the availability of critical components and raw materials essential for high-tech assembly in India.",
+        "india_impact": "As India aggressively pursues its 'Make in India' and PLI (Production Linked Incentive) schemes for electronics, reliance on Chinese inputs remains a structural bottleneck. These restrictions threaten to increase production costs and delay timelines for domestic manufacturers, potentially hindering the country's goal of becoming a global electronics hub.",
+        "what_to_watch": "Look for government announcements regarding alternative sourcing strategies or domestic incentives to accelerate the local production of critical electronic components.",
+        "source": "NewsBytes",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3FqZGFvQWF2TTZjVjVKVWVETUdQRHdvbUVxbnFKLW9scFBPbjVqSEk2cmVZbmFteTV1YVhhMTRIN3NkUkc4X3VGeVVKdVI1WlY1SXVPcmFLQkNSV3FBWm9SMzdNMFh1cGRUQmhWSVUtaTQyMGl5VjJSRUdmcTNVTHYtZHRxMzQwWXB6RWZ3WkYtb1h1ZFA0cTUwdnhEci1UMjFicGdJTGZlUmZ5NFRXcFFWSmNmbjZGc1g2ZG82MjF4QQ?oc=5",
+        "topic_bucket": "China & global trade"
+      }
+    ]
   }
 ]
